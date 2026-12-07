@@ -42,7 +42,7 @@ Cricket is far more than a contest of bat and ball; it is a timeless tapestry of
 
 
 1. In the first 15 to 20 deliveries, watch how much the ball swings or seams off the pitch. Let harmless balls go through to the [wicketkeeper](https://en.wikipedia.org/wiki/Wicket-keeper) rather than reaching out and risking an edge to the `slips.`
-1. Wait for the ball to come to you instead of pushing hard at it with stiff hands. Use soft hands and angle the bat face downward so close-in fielders cannot take easy `catches.`
+1. Wait for the ball to come to you instead of pushing hard at it with stiff hands. Use soft hands, and angle the bat face downward so close-in fielders cannot take easy `catches.`
 
 1. Break a long day down into 30-minute targets rather than worrying about a big score right away. When a fast bowler is steaming in with a new ball or a spinner finds turn, focus purely on survival until their `energy drops.`
 
